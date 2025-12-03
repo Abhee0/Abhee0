@@ -1,381 +1,415 @@
 <div align="center">
 
-<!-- Hero Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=200&section=header&text=Hi,%20I'm%20Abhee%20👋&fontSize=42&fontColor=e6edf3&fontAlignY=35&animation=fadeIn&desc=Building%20the%20future%20with%20code,%20one%20commit%20at%20a%20time&descSize=16&descAlignY=55&descAlign=50" width="100%"/>
+<!-- Animated Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1b27,100:0d1117&height=300&section=header&text=Abhee&fontSize=90&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Crafting%20Digital%20Experiences%20|%20AI%20Enthusiast%20|%20Code%20Alchemist&descAlignY=60&descAlign=50&descSize=18"/>
+
+<!-- Animated Wave -->
+<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" width="100%"/>
+
+<!-- Glowing Introduction -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&random=false&width=800&height=100&lines=%F0%9F%91%8B+Welcome+to+my+Digital+Universe;Where+Code+Meets+Creativity" alt="Typing SVG" /></a>
 
 <br/>
 
-<!-- Tagline -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Full-Stack+Developer+%7C+AI+Enthusiast;Building+Intelligent+Systems;Automating+the+Impossible;Crafting+Scalable+Solutions" alt="Typing SVG" />
+<!-- Dynamic Badges -->
+<img src="https://img.shields.io/github/followers/Abhee0?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=58A6FF" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Abhee0?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=58A6FF" alt="Stars"/>
+<a href="https://komarev.com/ghpvc/?username=Abhee0"><img src="https://komarev.com/ghpvc/?username=Abhee0&style=for-the-badge&color=58A6FF&labelColor=0d1117&label=VISITORS" alt="Profile Views"/></a>
 
-<br/>
+</div>
 
-<em>"Code is poetry written for machines to execute and humans to admire."</em>
-
-<br/><br/>
-
-<!-- Profile Views & Social Badges -->
-<a href="https://github.com/abhee"><img src="https://komarev.com/ghpvc/?username=abhee&style=for-the-badge&color=161b22&label=PROFILE+VIEWS" alt="Profile Views"/></a>
-<img src="https://img.shields.io/badge/Focus-AI%20%26%20Automation-161b22?style=for-the-badge&logo=openai&logoColor=white" alt="Focus"/>
-<img src="https://img.shields.io/badge/Living-India-161b22?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Living"/>
-
+<!-- Snake Animation -->
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%">
+</picture>
 </div>
 
 <br/>
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Developer" width="30" height="30" /> &nbsp;About Me
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> &nbsp;The Developer Behind The Code
 
-<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Computer" width="180" />
+<br/>
+
+<table align="center">
+<tr>
+<td width="50%">
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Developer" width="200" align="right"/>
+
+```js
+const abhee = {
+  pronouns: "he" | "him",
+  location: "India 🇮🇳",
+  currentFocus: "AI-Powered Systems",
+  
+  skills: {
+    code: ["JS", "TS", "Python", "C"],
+    web3: ["Solidity", "Smart Contracts"],
+    ai: ["Agents", "Automation", "ML"]
+  },
+  
+  philosophy: "Build. Break. Learn. Repeat.",
+  
+  funFact: "I debug with console.log 
+            and I'm proud of it 😄"
+};
+```
+
+</td>
+<td width="50%">
+
+<div align="center">
+
+### 🎯 Current Mission
+
+<br/>
 
 ```yaml
-name: Abhee
-role: Full-Stack Developer & AI Enthusiast
-location: Building from anywhere 🌍
-currently_working_on: AI-powered automation systems
-learning: Advanced AI agents & Web3 technologies
-passion: Turning complex problems into elegant solutions
+🔭 Building: AI-powered automation systems
+🌱 Learning: Advanced AI Agents & Web3
+💡 Exploring: System Design Patterns
+🎮 Side Quest: Making code beautiful
 ```
 
 <br/>
 
-I'm a **passionate developer** who thrives at the intersection of **creativity and logic**. I build systems that don't just work—they **think, adapt, and scale**.
+### ⚡ Fun Facts
 
-From crafting **intelligent AI agents** to architecting **robust backend systems**, I'm driven by the challenge of solving real-world problems with clean, efficient code.
+```python
+while alive:
+    eat()
+    sleep()
+    code()
+    repeat()
+```
 
-When I'm not coding, you'll find me exploring the latest in **Web3**, experimenting with **automation workflows**, or diving deep into **system design patterns**.
+</div>
 
-<br clear="right"/>
+</td>
+</tr>
+</table>
 
 <br/>
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="30" height="30" /> &nbsp;Tech Stack
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;Arsenal of Technologies
 
 <br/>
 
 <div align="center">
 
-### 💻 Languages
+<!-- Languages -->
+<details open>
+<summary><b>💻 Programming Languages</b></summary>
 <br/>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Solidity](https://img.shields.io/badge/Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=363636)
-
-<br/>
-
-### 🎨 Frontend
-<br/>
-
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4)
+<img src="https://skillicons.dev/icons?i=js,ts,python,c,solidity&theme=dark&perline=5" />
+</details>
 
 <br/>
 
-### ⚙️ Backend
+<!-- Frontend -->
+<details open>
+<summary><b>🎨 Frontend Development</b></summary>
 <br/>
-
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=node.js&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-
-<br/>
-
-### 🗄️ Databases
-<br/>
-
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,nextjs&theme=dark&perline=5" />
+</details>
 
 <br/>
 
-### 🛠️ Tools & Platforms
+<!-- Backend -->
+<details open>
+<summary><b>⚙️ Backend & Database</b></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark&perline=5" />
+</details>
+
 <br/>
 
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-![Postman](https://img.shields.io/badge/Postman-0d1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+<!-- Tools -->
+<details open>
+<summary><b>🛠️ Tools & Platforms</b></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark&perline=5" />
+</details>
 
 <br/>
 
-### 🤖 AI & Automation
+<!-- AI -->
+<details open>
+<summary><b>🤖 AI & Automation</b></summary>
 <br/>
-
-![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=412991)
-![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![Python ML](https://img.shields.io/badge/ML_/_AI-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+</details>
 
 </div>
 
 <br/>
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" alt="Rocket" width="30" height="30" /> &nbsp;Featured Projects
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> &nbsp;Featured Creations
 
 <br/>
 
 <div align="center">
-
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-<h3 align="center">🧠 AI-Based Habit Tracker</h3>
-
-<div align="center">
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/LIVE-Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/CODE-Repository-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
+### 🧠 AI-Based Habit Tracker
 <br/>
 
-<p align="center">
-<strong>Intelligent habit tracking with AI-powered predictions</strong>
-</p>
+> *Intelligent habit tracking powered by machine learning*
 
-<p align="center">
-Leverages machine learning to predict habit success rates and provides personalized recommendations for building lasting routines.
-</p>
+```
+🎯 Smart Predictions
+📊 Personalized Insights  
+🔄 Adaptive Recommendations
+📈 Progress Analytics
+```
 
 <p align="center">
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node-339933?style=flat-square&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/AI-412991?style=flat-square&logo=openai&logoColor=white"/>
 </p>
 
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/🔗_Live_Demo-58A6FF?style=for-the-badge"/></a>
+<a href="#"><img src="https://img.shields.io/badge/📂_Source-161b22?style=for-the-badge"/></a>
+</p>
+
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-<h3 align="center">🔐 Token Generator App</h3>
-
-<div align="center">
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/LIVE-Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/CODE-Repository-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
+### 🔐 Token Generator App
 <br/>
 
-<p align="center">
-<strong>Secure OTP generation with AI Studio integration</strong>
-</p>
+> *Secure OTP generation with AI Studio integration*
+
+```
+🔒 Time-Based OTPs
+🤖 AI Studio Integration
+⚡ Lightning Fast
+🛡️ Enterprise Security
+```
 
 <p align="center">
-A robust token generation system featuring time-based OTPs, secure authentication flows, and seamless AI Studio integration.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node-339933?style=flat-square&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI_Studio-4285F4?style=flat-square&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_AI-4285F4?style=flat-square&logo=google&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/🔗_Live_Demo-58A6FF?style=for-the-badge"/></a>
+<a href="#"><img src="https://img.shields.io/badge/📂_Source-161b22?style=for-the-badge"/></a>
 </p>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-<h3 align="center">🛡️ Role-Based API System</h3>
-
-<div align="center">
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/LIVE-Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/CODE-Repository-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
+### 🛡️ Role-Based API System
 <br/>
 
-<p align="center">
-<strong>Enterprise-grade access control architecture</strong>
-</p>
+> *Enterprise-grade access control architecture*
+
+```
+👥 Granular Permissions
+🔑 JWT Authentication
+📋 Audit Logging
+🚀 Scalable Middleware
+```
 
 <p align="center">
-Comprehensive role-based authentication system with granular permissions, JWT security, and scalable middleware architecture.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node-339933?style=flat-square&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
 </p>
 
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/🔗_Live_Demo-58A6FF?style=for-the-badge"/></a>
+<a href="#"><img src="https://img.shields.io/badge/📂_Source-161b22?style=for-the-badge"/></a>
+</p>
+
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-<h3 align="center">📋 Work Orders Management</h3>
-
-<div align="center">
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/LIVE-Preview-58A6FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="#" target="_blank"><img src="https://img.shields.io/badge/CODE-Repository-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
-</div>
-
+### 📋 Work Orders Management
 <br/>
 
-<p align="center">
-<strong>Complete business operations dashboard</strong>
-</p>
+> *Complete business operations dashboard*
 
-<p align="center">
-Full-featured work order management with real-time tracking, automated invoicing, analytics dashboard, and team collaboration tools.
-</p>
+```
+📊 Real-time Tracking
+💰 Automated Invoicing
+📈 Analytics Dashboard
+👥 Team Collaboration
+```
 
 <p align="center">
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node-339933?style=flat-square&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="#"><img src="https://img.shields.io/badge/🔗_Live_Demo-58A6FF?style=for-the-badge"/></a>
+<a href="#"><img src="https://img.shields.io/badge/📂_Source-161b22?style=for-the-badge"/></a>
 </p>
 
 </td>
 </tr>
 </table>
-
 </div>
 
 <br/>
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Beating%20Heart.png" alt="Heart" width="30" height="30" /> &nbsp;What Drives Me
+## <img src="https://media.giphy.com/media/ZCN6F3FAkwsyOGU2RS/giphy.gif" width="30"> &nbsp;GitHub Analytics
 
 <br/>
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Robot.png" width="48" height="48" alt="AI"/>
-<br/><strong>AI Agents</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Globe%20with%20Meridians.png" width="48" height="48" alt="Web3"/>
-<br/><strong>Web3</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="48" height="48" alt="Automation"/>
-<br/><strong>Automation</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Building%20Construction.png" width="48" height="48" alt="Architecture"/>
-<br/><strong>Backend<br/>Architecture</strong>
-</td>
-</tr>
-<tr>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="48" height="48" alt="Full-Stack"/>
-<br/><strong>Full-Stack<br/>Systems</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="48" height="48" alt="DevOps"/>
-<br/><strong>DevOps</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Cloud.png" width="48" height="48" alt="Cloud"/>
-<br/><strong>Cloud<br/>Deployment</strong>
-</td>
-<td align="center" width="150">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="48" height="48" alt="Innovation"/>
-<br/><strong>Innovation</strong>
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="30" height="30" /> &nbsp;GitHub Analytics
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/abhee">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhee&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&ring_color=58A6FF"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=abhee&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"/>
-</a>
+<!-- Trophies -->
+<img src="https://github-profile-trophy.vercel.app/?username=Abhee0&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=15" width="100%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhee&bg_color=0d1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%"/>
+<!-- Stats Cards in a Row -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abhee0&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&ring_color=58A6FF&include_all_commits=true&count_private=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhee0&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&sideLabels=58A6FF"/>
+
+<br/><br/>
+
+<!-- Languages Card -->
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhee0&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9&langs_count=8"/>
+
+<br/><br/>
+
+<!-- Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhee0&bg_color=0d1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&hide_border=true&custom_title=📈%20Contribution%20Graph" width="98%"/>
 
 </div>
 
 <br/>
 
-<!-- Divider -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Incoming%20Envelope.png" alt="Contact" width="30" height="30" /> &nbsp;Let's Connect
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp;What Fuels My Passion
+
+<br/>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Robot.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Globe%20with%20Meridians.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Building%20Construction.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="60"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="60"/>
+
+<br/><br/>
+
+```
+   AI Agents  ·  Web3  ·  Automation  ·  Backend Architecture  ·  Full-Stack  ·  DevOps  ·  Innovation
+```
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Code%20is%20like%20humor.%20When%20you%20have%20to%20explain%20it,%20it%27s%20bad.&author=Cory%20House" alt="Dev Quote"/>
+
+</div>
+
+<br/>
+
+<!-- Glowing Divider -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="30"> &nbsp;Let's Connect
 
 <br/>
 
 <div align="center">
 
 <a href="https://linkedin.com/in/abhee" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://instagram.com/abhee" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="mailto:abhee@email.com" target="_blank">
-<img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="https://twitter.com/abhee" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
+<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/Abhee0" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote"/>
+### 💬 Open for Collaborations!
+
+<img src="https://img.shields.io/badge/Available_for-Freelance_Work-58A6FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Open_to-New_Opportunities-58A6FF?style=for-the-badge"/>
 
 </div>
 
 <br/>
 
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer" width="100%"/>
+<!-- Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:0d1117&height=150&section=footer"/>
 
 <div align="center">
 
-<strong>⚡ "The best code is no code at all. The second best is clean, maintainable code." ⚡</strong>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Wave" width="40" />
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Made%20with-❤️%20%26%20Coffee-0d1117?style=flat-square" alt="Made with love"/>
+**Thanks for visiting!** 
+
+<sub>If you like what you see, consider giving a ⭐</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Built_with-❤️_&_☕-0d1117?style=flat-square"/>
 
 </div>
