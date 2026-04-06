@@ -16,22 +16,23 @@
 
 ## 👨‍💻 About The Engineer
 
-I am a **4th Year AIML Engineering Student** and a Full Stack Developer passionate about **automating the mundane**. My expertise lies in bridging the gap between robust **MERN architectures** and intelligent **AI Agents**.
+I'm a **4th Year AIML Engineering Student** who doesn't wait for graduation to ship real things. I build **full-stack products**, orchestrate **autonomous AI agents**, and co-found **actual startups** — all before the semester ends.
 
-Currently, I am expanding into the **Web3 ecosystem**, applying my engineering fundamentals to build secure, decentralized applications using **Rust and Solidity**.
+My sweet spot? The intersection of **robust MERN architecture**, **intelligent automation**, and **decentralized Web3 systems**. I don't just write code — I design systems that scale, secure, and surprise.
+
+> *"Code is the medium. Impact is the goal."*
 
 <br/>
 
 ## 🚀 How I Work: The Engineering Mindset
 
-In today's fast-paced tech landscape, code is just a tool. Here is how I approach problems:
-
 | Phase | My Methodology |
 | :--- | :--- |
-| **1. Architecture First** | I don't just code; I design. I use **System Design** principles to ensure scalability and maintainability before writing a single line. |
-| **2. Automation Core** | If a task is repeated twice, I automate it. I build **AI Agents** and scripts to handle workflows (e.g., packaging automation, authenticators). |
-| **3. Security & Perf.** | Security isn't an afterthought. From **JWT/OAuth** in Web2 to **Gas Optimization** in Web3, I prioritize secure, efficient code. |
-| **4. Continuous Iteration** | "Build. Break. Learn." isn't just a motto; it's my CI/CD pipeline. I rely on rapid feedback loops and rigorous testing. |
+| **1. Architecture First** | I don't just code; I design. **System Design** principles ensure scalability and maintainability before a single line is written. |
+| **2. Automation Core** | If a task repeats twice, I automate it. I build **AI Agents** and scripts that replace manual workflows entirely. |
+| **3. Security & Perf.** | Security is never an afterthought. From **JWT/OAuth** in Web2 to **Gas Optimization** in Web3 — secure and efficient, always. |
+| **4. Continuous Iteration** | "Build. Break. Learn." isn't a motto — it's my CI/CD pipeline. Rapid feedback loops and rigorous testing are non-negotiable. |
+| **5. Founder's Lens** | Having co-founded a venture, I write code with **business context** — every feature is weighed against user value and operational reality. |
 
 <br/>
 
@@ -58,6 +59,10 @@ In today's fast-paced tech landscape, code is just a tool. Here is how I approac
 
 <br/>
 
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<br/>
+
 ## 💡 Featured Engineering Projects
 
 <div align="center">
@@ -68,12 +73,13 @@ In today's fast-paced tech landscape, code is just a tool. Here is how I approac
 ### 🧠 AI-Driven Habit Optimization
 > *Personalized behavioral analytics engine*
 
-A full-stack application leveraging ML algorithms to analyze user habits and provide adaptive recommendations.
+A full-stack application leveraging ML algorithms to analyze user habits and deliver adaptive, data-driven recommendations — not generic tips.
+
 * **Tech:** React, Node.js, MongoDB, Python (ML)
 * **Key Feature:** Predictive analytics for habit retention.
 
 <p align="center">
-<a href="#"><img src="https://img.shields.io/badge/View_Code-Od1117?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/View_Code-0d1117?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 </td>
@@ -82,12 +88,13 @@ A full-stack application leveraging ML algorithms to analyze user habits and pro
 ### 🛡️ Enterprise API Gateway (RBAC)
 > *Secure, Scalable Backend Architecture*
 
-A robust backend system implementing Role-Based Access Control designed for high-security environments.
+A battle-hardened backend implementing Role-Based Access Control for high-security environments — because "auth as an afterthought" isn't an option.
+
 * **Tech:** Express.js, JWT, Redis, Docker
 * **Key Feature:** Granular permission layers & Audit logging.
 
 <p align="center">
-<a href="#"><img src="https://img.shields.io/badge/View_Code-Od1117?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/View_Code-0d1117?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 </td>
@@ -95,15 +102,16 @@ A robust backend system implementing Role-Based Access Control designed for high
 <tr>
 <td width="50%" valign="top">
 
-### 📦 AutoRise: Business Automation
-> *Operational dashboard for Packaging Industry*
+### 📦 AutoRise: Business Automation ERP
+> *Operational dashboard for the Packaging Industry*
 
-A comprehensive ERP solution designed to digitize manual workflows in the packaging sector.
-* **Tech:** MERN Stack, Real-time Socket.io
+A full-featured ERP solution built to digitize manual, paper-heavy workflows — turning operational chaos into real-time clarity.
+
+* **Tech:** MERN Stack, Socket.io
 * **Key Feature:** Automated Invoicing & Inventory Tracking.
 
 <p align="center">
-<a href="#"><img src="https://img.shields.io/badge/View_Code-Od1117?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/View_Code-0d1117?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 </td>
@@ -112,12 +120,13 @@ A comprehensive ERP solution designed to digitize manual workflows in the packag
 ### 🔐 Auth-Validator & Token Gen
 > *Secure Verification System*
 
-QR-based authenticity validator and Time-based OTP generation service integrated with Google AI Studio.
+QR-based authenticity validator and TOTP generation service integrated with Google AI Studio — tamper-proof by design.
+
 * **Tech:** Node.js, Google Gemini API, Crypto modules
 * **Key Feature:** Anti-tamper verification logic.
 
 <p align="center">
-<a href="#"><img src="https://img.shields.io/badge/View_Code-Od1117?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/View_Code-0d1117?style=flat-square&logo=github&logoColor=white"/></a>
 </p>
 
 </td>
@@ -130,4 +139,44 @@ QR-based authenticity validator and Time-based OTP generation service integrated
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 <br/>
+
+## 🌍 Beyond The IDE: Founder & Operator
+
+> *Because the best engineers understand the business they're building for.*
+
+<div align="center">
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### ✈️ Global Yatrik — Co-Founder & Head of Operations
+> *Where engineering discipline meets real-world chaos*
+
+Most engineers stop at code. I also run the ship. As Co-Founder of **Global Yatrik**, a travel venture, I own the operational backbone — translating strategy into execution while keeping vendors, clients, and timelines aligned.
+
+This isn't side-hustle territory. Running a startup teaches what no classroom does: **how to make fast decisions under uncertainty**, communicate across functions, and build processes that scale without breaking.
+
+| Domain | What I Actually Do |
+| :--- | :--- |
+| 🤝 **Stakeholder Management** | Vendor negotiations, partnership building, client relationship ownership |
+| 🗺️ **Operations Design** | Streamlining client journey timelines from inquiry to post-trip |
+| 📊 **Strategic Planning** | Identifying growth levers, defining OKRs, and executing quarterly pivots |
+| ⚡ **Cross-functional Comms** | Bridging tech, ops, and business teams — no silos, no information bottlenecks |
+
+> *The result: a tighter engineering brain that asks "will this scale in the real world?" before writing line one.*
+
+</td>
+</tr>
+</table>
 </div>
+
+<br/>
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<br/>
+
+---
+![readme-live](https://res.cloudinary.com/drjvwgjiv/image/upload/v1775463407/readme-live/320fe377-7c60-4d2a-b8ab-9b24dffd9222.png)
+
+<br/>
