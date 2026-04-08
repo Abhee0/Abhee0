@@ -44,7 +44,7 @@ My sweet spot? The intersection of **robust MERN architecture**, **intelligent a
 
 <div align="center">
 
-| **Core Stack (MERN)** | **AI & Machine Learning ** | **Web3 & Blockchain** |
+| **Core Stack (MERN)** | **AI & Machine Learning** | **Web3 & Blockchain** |
 | :---: | :---: | :---: |
 | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts&theme=dark" /> | <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" /> | <img src="https://skillicons.dev/icons?i=solidity,rust,ethereum&theme=dark" /> |
 | *Enterprise App Development* | *Machine Learning & Agents* | *Smart Contracts & dApps* |
